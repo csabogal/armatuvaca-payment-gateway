@@ -28,6 +28,22 @@ Implementación Full Stack de la prueba técnica de procesamiento de pagos con t
 
 ---
 
+## Capturas de Pantalla
+
+### Checkout y Desglose Tributario (`React + Tailwind`)
+![Checkout de aportes con detección de franquicia y desglose tributario](docs/screenshots/checkout-ui.png)
+
+### Idempotencia ante Reintentos (`Idempotency-Key`)
+![Prueba de replay idempotente sin duplicar cobros](docs/screenshots/idempotencia-replay.png)
+
+### Documentación Interactiva (`OpenAPI / Swagger`)
+![Documentación Swagger UI con endpoints JWT y pagos](docs/screenshots/swagger-docs.png)
+
+### Suite de Pruebas Automatizadas (`pytest`)
+![Ejecución de pruebas automatizadas en verde](docs/screenshots/tests-pytest.png)
+
+---
+
 ## Arranque Rápido con Docker (PostgreSQL + Backend + Frontend)
 
 ```bash
